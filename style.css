@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(150deg,rgb(131, 131, 238), pink, rgb(222, 222, 88), rgb(199, 73, 88), rgb(221, 95, 221));
+    background-size: 500% 500%;
+    animation: gd 5s ease infinite;
+}
+
+@keyframes gd {
+    0%, 50% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 100% 50%;
+    }
+}
+h2 {
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.login-container {
+    max-width: 1000px;
+    width: 95%;
+    margin: 15px auto;
+    padding: 30px;
+    border: 2px solid rgb(203, 119, 203);
+    border-radius: 15px;
+    box-shadow: 0px 8px 30px black;
+   
+}
+
+form {
+    padding: 30px;
+    width: 100%;
+    margin: 10px auto;
+    text-align: center;
+    border: 2px solid rgb(203, 119, 203);
+    border-radius: 12px;
+}
+.form-floating {
+    margin-bottom: 25px;
+    width: 100%;
+}
+.form-control {
+    width: 70%;
+    margin: auto;
+    padding: 12px;
+    padding-top: 20px;
+    border-radius: 8px;
+    border: 2px solid purple;
+   
+}
+.form-floating label {
+    margin-left: 15%;
+} 
+
+button {
+    background-color: purple ;
+    color: white ;
+    padding: 10px 25px;
+    border-radius: 10px ;
+   
+}
+
